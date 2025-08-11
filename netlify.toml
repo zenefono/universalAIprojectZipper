@@ -1,0 +1,13 @@
+# Esempio di netlify.toml
+# Questo file va inserito nella radice del tuo progetto.
+
+# Non è necessario un comando di build per questa app statica
+[build]
+  command = ""
+  publish = "/" # La root del repository è la directory di pubblicazione
+
+# Reindirizza tutte le richieste a index.html per gestire il routing lato client
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
